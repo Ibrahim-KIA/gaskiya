@@ -1,0 +1,21 @@
+{
+  "name": "gaskiya",
+  "version": "0.1.0",
+  "description": "Open-source, offline checker that helps young people spot fake scholarships, jobs, loans and grants before they pay or share personal data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "WSTAR Technologies Ltd (Ace-Opportunity)",
+  "bin": { "gaskiya": "./cli.js" },
+  "main": "./src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "train": "node scripts/train.js",
+    "evaluate": "node scripts/evaluate.js",
+    "stats": "node scripts/stats.js",
+    "export-data": "node scripts/export-data.js",
+    "serve": "node scripts/serve.js"
+  },
+  "keywords": ["scam-detection", "youth", "opportunities", "nigeria", "digital-public-good", "misinformation", "offline"]
+}

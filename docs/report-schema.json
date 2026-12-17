@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "gaskiya-report/1",
+  "title": "Gaskiya anonymous scam report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "date", "channel", "kind", "state", "level", "score", "signals", "domains", "lostMoney", "text"],
+  "properties": {
+    "schema": { "const": "gaskiya-report/1" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]{12}$", "description": "Random, not linked to any person or device" },
+    "date": { "type": "string", "format": "date", "description": "Day only, no time" },
+    "channel": { "enum": ["whatsapp", "sms", "email", "facebook", "instagram", "x", "tiktok", "telegram", "website", "in_person", "other"] },
+    "kind": { "enum": ["scholarship", "job", "internship", "loan", "grant", "training", "visa", "other"] },
+    "state": { "type": ["string", "null"], "description": "Nigerian state or FCT, optional" },
+    "level": { "enum": ["high", "medium", "low"] },
+    "score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "signals": { "type": "array", "items": { "type": "string" } },
+    "domains": { "type": "array", "items": { "type": "string" }, "description": "Registrable domains only, never full links" },
+    "lostMoney": { "type": "boolean" },
+    "text": { "type": "string", "maxLength": 2000, "description": "Message with phone numbers, e-mails, ID, account and card numbers removed" }
+  }
+}

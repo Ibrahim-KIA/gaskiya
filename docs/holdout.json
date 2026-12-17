@@ -1,0 +1,8 @@
+{
+  "dataset": "data/holdout-messages.jsonl",
+  "messages": 40,
+  "precision": 1,
+  "recall": 1,
+  "missed": [],
+  "falseAlarms": []
+}

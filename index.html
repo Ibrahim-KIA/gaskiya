@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaskiya: check an opportunity before you pay</title>
+  <meta name="description" content="Free, open-source checker that helps young people spot fake scholarships, jobs, loans and grants. Works on your phone; your message never leaves it.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0b3d2e">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Gaskiya</h1>
+    <p class="tag" data-i18n="tag">Got a message about a scholarship, job, loan or grant? Check it before you pay or share your details.</p>
+    <label class="lang">Language
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="pcm">Naija Pidgin</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <label for="msg" data-i18n="paste">Paste the message here</label>
+    <textarea id="msg" rows="8" placeholder="e.g. Student loan 2027 is out! Pay N3,500 processing fee at ..."></textarea>
+    <div class="row">
+      <button id="check" type="button" data-i18n="check">Check it</button>
+      <button id="clear" type="button" class="quiet" data-i18n="clear">Clear</button>
+    </div>
+    <p class="privacy" data-i18n="privacy">Your message is checked on this phone. Nothing is sent anywhere.</p>
+    <section id="result" hidden aria-live="polite">
+      <h2 id="headline"></h2>
+      <div id="meter" role="img"><span></span></div>
+      <h3 id="whyTitle"></h3>
+      <ul id="why"></ul>
+      <p id="note"></p>
+      <ul id="official"></ul>
+      <h3 id="adviceTitle"></h3>
+      <ul id="advice"></ul>
+      <details>
+        <summary data-i18n="reportTitle">Help others: make an anonymous report</summary>
+        <p data-i18n="reportHelp">Phone numbers, e-mails and ID or account numbers are removed. Copy the report and send it to the Ace-Opportunity team or your school's opportunity desk.</p>
+        <label>Where did you get it?
+          <select id="channel">
+            <option value="whatsapp">WhatsApp</option><option value="sms">SMS</option><option value="email">E-mail</option>
+            <option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="x">X</option>
+            <option value="tiktok">TikTok</option><option value="telegram">Telegram</option><option value="website">Website</option>
+            <option value="in_person">In person</option><option value="other">Other</option>
+          </select>
+        </label>
+        <button id="makeReport" type="button" class="quiet" data-i18n="copyReport">Copy anonymous report</button>
+        <pre id="reportOut"></pre>
+      </details>
+      <p class="small" id="disclaimer"></p>
+    </section>
+  </main>
+  <footer>
+    <p>Open source (MIT) by Ace-Opportunity, WSTAR Technologies Ltd, Zaria, Nigeria. <a href="https://github.com/Ibrahim-KIA/gaskiya">Source code</a></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

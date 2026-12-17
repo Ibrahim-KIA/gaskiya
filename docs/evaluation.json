@@ -1,0 +1,59 @@
+{
+  "dataset": "data/seed-messages.jsonl",
+  "messages": 100,
+  "scams": 50,
+  "folds": 5,
+  "note": "Synthetic seed data written by the team. Real-world accuracy must be measured in the pilot.",
+  "results": {
+    "rules_only": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "tn": 50,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missed": [],
+      "falseAlarms": []
+    },
+    "model_only": {
+      "tp": 50,
+      "fp": 3,
+      "fn": 0,
+      "tn": 47,
+      "precision": 0.943,
+      "recall": 1,
+      "f1": 0.971,
+      "missed": [],
+      "falseAlarms": [
+        "seed-092",
+        "seed-099",
+        "seed-080"
+      ]
+    },
+    "combined": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "tn": 50,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "missed": [],
+      "falseAlarms": []
+    },
+    "high_only_combined": {
+      "tp": 49,
+      "fp": 0,
+      "fn": 1,
+      "tn": 50,
+      "precision": 1,
+      "recall": 0.98,
+      "f1": 0.99,
+      "missed": [
+        "seed-030"
+      ],
+      "falseAlarms": []
+    }
+  }
+}
